@@ -3,7 +3,7 @@
 DevOps and cloud engineering. I build software and run the infrastructure behind it.
 
 ## Current project: [As-Sa'ee](https://github.com/as-saee)
-A personal life OS, built in public.
+A personal life OS.
 
 | Area | What is there |
 |---|---|
